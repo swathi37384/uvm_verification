@@ -1,0 +1,136 @@
+TOOL:	xrun	25.03-s001: Started on Dec 13, 2026 at 09:57:18 EST
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+	Top level design units:
+		uvm_pkg
+		fa_uvm_pkg
+		fa_top
+xmelab: *W,COVDCL: By default expression coverage is scored only for Verilog logical operators (|| and &&) and VHDL logical operators (OR, AND, NOR, and NAND), and is scored only in condition expressions. To score coverage for other operators and for expressions in other statements, use the "set_expr_coverable_operators" and "set_expr_coverable_statements" coverage configuration file commands with suitable options at elaboration.
+xmelab: *W,CGPIDF: Covergroup "per_instance" option , by default, is set as 0.
+xmelab: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+Loading snapshot worklib.fa_top:sv .................... Done
+SVSEED default: 1
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> source /xcelium25.03/tools//methodology/UVM/CDNS-1.2/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(412) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+CDNS-UVM-1.2 (25.03-s001)
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test fa_test...
+UVM_INFO environment.sv(33) @ 0: uvm_test_top.env [ENV] End of Elaboration Phase
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(605) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               fa_test                 -     @1582
+  env                      fa_environment          -     @1647
+    agent                  fa_agent                -     @1679
+      drv                  fa_driver               -     @2527
+        rsp_port           uvm_analysis_port       -     @2627
+        seq_item_port      uvm_seq_item_pull_port  -     @2577
+      mon                  fa_monitor              -     @2658
+        ap                 uvm_analysis_port       -     @2708
+      seqr                 fa_sequencer            -     @1823
+        rsp_export         uvm_analysis_export     -     @1937
+        seq_item_export    uvm_seq_item_pull_imp   -     @2496
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    cov                    fa_coverage             -     @1793
+      analysis_imp         uvm_analysis_imp        -     @1843
+    scb                    fa_scoreboard           -     @1710
+      analysis_export      uvm_analysis_imp        -     @1760
+--------------------------------------------------------------
+
+UVM_INFO sequence_new.sv(10) @ 0: uvm_test_top.env.agent.seqr@@seq [NEW_SEQ] New Sequence Executed
+UVM_INFO sequence_new.sv(22) @ 0: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=1 Cin=0
+UVM_INFO scoreboard.sv(26) @ 15000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=1 Cin=0 Sum=0 Cout=1
+UVM_INFO monitor.sv(36) @ 15000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=1 cin=0 sum=0 cout=1
+UVM_INFO sequence_new.sv(22) @ 20000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=0 Cin=0
+UVM_INFO scoreboard.sv(26) @ 35000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=0 Cin=0 Sum=1 Cout=0
+UVM_INFO monitor.sv(36) @ 35000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=0 cin=0 sum=1 cout=0
+UVM_INFO sequence_new.sv(22) @ 40000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=1 Cin=1
+UVM_INFO scoreboard.sv(26) @ 55000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=1 Cin=1 Sum=1 Cout=1
+UVM_INFO monitor.sv(36) @ 55000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=1 cin=1 sum=1 cout=1
+UVM_INFO sequence_new.sv(22) @ 60000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=1 Cin=1
+UVM_INFO scoreboard.sv(26) @ 75000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=1 Cin=1 Sum=1 Cout=1
+UVM_INFO monitor.sv(36) @ 75000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=1 cin=1 sum=1 cout=1
+UVM_INFO sequence_new.sv(22) @ 80000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=0 Cin=1
+UVM_INFO scoreboard.sv(26) @ 95000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=0 Cin=1 Sum=0 Cout=1
+UVM_INFO monitor.sv(36) @ 95000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=0 cin=1 sum=0 cout=1
+UVM_INFO sequence_new.sv(22) @ 100000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=1 Cin=0
+UVM_INFO scoreboard.sv(26) @ 115000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=1 Cin=0 Sum=0 Cout=1
+UVM_INFO monitor.sv(36) @ 115000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=1 cin=0 sum=0 cout=1
+UVM_INFO sequence_new.sv(22) @ 120000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=0 Cin=0
+UVM_INFO scoreboard.sv(26) @ 135000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=0 Cin=0 Sum=1 Cout=0
+UVM_INFO monitor.sv(36) @ 135000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=0 cin=0 sum=1 cout=0
+UVM_INFO sequence_new.sv(22) @ 140000: uvm_test_top.env.agent.seqr@@seq [SEQ] Generated A=1 B=1 Cin=0
+UVM_INFO scoreboard.sv(26) @ 155000: uvm_test_top.env.scb [SCOREBOARD] PASS: A=1 B=1 Cin=0 Sum=0 Cout=1
+UVM_INFO monitor.sv(36) @ 155000: uvm_test_top.env.agent.mon [MONITOR] A=1 B=1 cin=0 sum=0 cout=1
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_objection.svh(1271) @ 170000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO scoreboard.sv(40) @ 170000: uvm_test_top.env.scb [SCB] Extract Phase Executed
+UVM_INFO scoreboard.sv(49) @ 170000: uvm_test_top.env.scb [CHECK] All Tests Passed
+UVM_INFO coverage.sv(43) @ 170000: uvm_test_top.env.cov [COVERAGE] Full Adder Coverage = 75.00%
+UVM_INFO scoreboard.sv(57) @ 170000: uvm_test_top.env.scb [RESULT] PASS COUNT =8 | FAIL COUNT =0
+UVM_INFO test.sv(35) @ 170000: uvm_test_top [TEST] Simulation Completed
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_report_server.svh(851) @ 170000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   35
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[CHECK]     1
+[COVERAGE]     1
+[ENV]     1
+[MONITOR]     8
+[NEW_SEQ]     1
+[RESULT]     1
+[RNTST]     1
+[SCB]     1
+[SCOREBOARD]     8
+[SEQ]     8
+[TEST]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+
+Simulation complete via $finish(1) at time 170 NS + 59
+/xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh:543     $finish;
+xcelium> exit
+xmsim: *N,COVCGN: Coverage configuration file command "set_covergroup -new_instance_reporting" can be specified to improve the scoping and naming of covergroup instances. It may be noted that subsequent merging of a coverage database saved with this command and a coverage database saved without this command is not allowed.
+xmsim: *W,CGPIZE: Instance coverage for covergroup instance "fa_cg" will not be dumped to database as per_instance option value is set to 0:./coverage.sv, 6.
+xmsim: *W,CGPIZE: Instance coverage for covergroup instance "fa_cg" will not be dumped to database as per_instance option value is set to 0:./coverage.sv, 6.
+
+coverage setup:
+  workdir  :  ./cov_work
+  dutinst  :  fa_top(fa_top)
+  scope    :  scope
+  testname :  test
+
+coverage files:
+  model(design data) :  ./cov_work/scope/icc_53424752_3ada1fd2.ucm
+  data               :  ./cov_work/scope/test/icc_53424752_3ada1fd2.ucd
+TOOL:	xrun	25.03-s001: Exiting on Dec 13, 2026 at 09:57:26 EST  (total: 00:00:08)
+Done
