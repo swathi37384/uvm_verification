@@ -1,0 +1,109 @@
+TOOL:	xrun	25.03-s001: Started on Dec 20, 2026 at 03:23:51 EST
+xrun: 25.03-s001: (c) Copyright 1995-2025 Cadence Design Systems, Inc.
+	Top level design units:
+		uvm_pkg
+		d_uvm_pkg
+		fa_top
+Loading snapshot worklib.fa_top:sv .................... Done
+SVSEED default: 1
+xcelium> source /xcelium25.03/tools/xcelium/files/xmsimrc
+xcelium> source /xcelium25.03/tools//methodology/UVM/CDNS-1.2/sv/files/tcl/uvm_sim.tcl
+xcelium> run
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(412) @ 0: reporter [UVM/RELNOTES] 
+----------------------------------------------------------------
+CDNS-UVM-1.2 (25.03-s001)
+(C) 2007-2014 Mentor Graphics Corporation
+(C) 2007-2014 Cadence Design Systems, Inc.
+(C) 2006-2014 Synopsys, Inc.
+(C) 2011-2013 Cypress Semiconductor Corp.
+(C) 2013-2014 NVIDIA Corporation
+----------------------------------------------------------------
+
+  ***********       IMPORTANT RELEASE NOTES         ************
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_NO_DEPRECATED undefined.
+  See http://www.eda.org/svdb/view.php?id=3313 for more details.
+
+  You are using a version of the UVM library that has been compiled
+  with `UVM_OBJECT_DO_NOT_NEED_CONSTRUCTOR undefined.
+  See http://www.eda.org/svdb/view.php?id=3770 for more details.
+
+      (Specify +UVM_NO_RELNOTES to turn off this notice)
+
+UVM_INFO @ 0: reporter [RNTST] Running test d_test...
+UVM_INFO environment.sv(30) @ 0: uvm_test_top.env [ENV] End of Elaboration Phase
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh(605) @ 0: reporter [UVMTOP] UVM testbench topology:
+--------------------------------------------------------------
+Name                       Type                    Size  Value
+--------------------------------------------------------------
+uvm_test_top               d_test                  -     @1577
+  env                      d_environment           -     @1640
+    agent                  d_agent                 -     @1672
+      drv                  d_driver                -     @2438
+        rsp_port           uvm_analysis_port       -     @2538
+        seq_item_port      uvm_seq_item_pull_port  -     @2488
+      mon                  d_monitor               -     @2569
+        ap                 uvm_analysis_port       -     @2619
+      seqr                 d_sequencer             -     @1786
+        rsp_export         uvm_analysis_export     -     @1848
+        seq_item_export    uvm_seq_item_pull_imp   -     @2407
+        arbitration_queue  array                   0     -    
+        lock_queue         array                   0     -    
+        num_last_reqs      integral                32    'd1  
+        num_last_rsps      integral                32    'd1  
+    scb                    d_scoreboard            -     @1703
+      analysis_export      uvm_analysis_imp        -     @1753
+--------------------------------------------------------------
+
+UVM_INFO scoreboard.sv(26) @ 16000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=1 din=1 dout=0 
+UVM_INFO monitor.sv(35) @ 16000: uvm_test_top.env.agent.mon [MONITOR] rst=1 din=1 dout=0 
+UVM_INFO scoreboard.sv(26) @ 36000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 36000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 56000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 56000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 76000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 76000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 96000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 96000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 116000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 116000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 136000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=0 din=1 dout=1 
+UVM_INFO monitor.sv(35) @ 136000: uvm_test_top.env.agent.mon [MONITOR] rst=0 din=1 dout=1 
+UVM_INFO scoreboard.sv(26) @ 156000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=1 din=1 dout=0 
+UVM_INFO monitor.sv(35) @ 156000: uvm_test_top.env.agent.mon [MONITOR] rst=1 din=1 dout=0 
+UVM_INFO scoreboard.sv(26) @ 176000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=1 din=0 dout=0 
+UVM_INFO monitor.sv(35) @ 176000: uvm_test_top.env.agent.mon [MONITOR] rst=1 din=0 dout=0 
+UVM_INFO scoreboard.sv(26) @ 196000: uvm_test_top.env.scb [SCOREBOARD] PASS: rst=1 din=0 dout=0 
+UVM_INFO monitor.sv(35) @ 196000: uvm_test_top.env.agent.mon [MONITOR] rst=1 din=0 dout=0 
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_objection.svh(1271) @ 210000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+UVM_INFO scoreboard.sv(40) @ 210000: uvm_test_top.env.scb [SCB] Extract Phase Executed
+UVM_INFO scoreboard.sv(49) @ 210000: uvm_test_top.env.scb [CHECK] All Tests Passed
+UVM_INFO scoreboard.sv(57) @ 210000: uvm_test_top.env.scb [RESULT] PASS COUNT =10 | FAIL COUNT =0
+UVM_INFO test.sv(35) @ 210000: uvm_test_top [TEST] Simulation Completed
+UVM_INFO /xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_report_server.svh(851) @ 210000: reporter [UVM/REPORT/SERVER] 
+--- UVM Report Summary ---
+
+** Report counts by severity
+UVM_INFO :   29
+UVM_WARNING :    0
+UVM_ERROR :    0
+UVM_FATAL :    0
+** Report counts by id
+[CHECK]     1
+[ENV]     1
+[MONITOR]    10
+[RESULT]     1
+[RNTST]     1
+[SCB]     1
+[SCOREBOARD]    10
+[TEST]     1
+[TEST_DONE]     1
+[UVM/RELNOTES]     1
+[UVMTOP]     1
+
+Simulation complete via $finish(1) at time 210 NS + 59
+/xcelium25.03/tools/methodology/UVM/CDNS-1.2/sv/src/base/uvm_root.svh:543     $finish;
+xcelium> exit
+TOOL:	xrun	25.03-s001: Exiting on Dec 20, 2026 at 03:23:59 EST  (total: 00:00:08)
+Done
